@@ -33,7 +33,7 @@ nav .links a{flex:none;text-decoration:none;font-size:14.5px;padding:8px 11px;bo
 nav .links a:hover{background:rgba(255,255,255,.1);color:#fff}
 @media(max-width:640px){nav b{display:none}}
 </style>
-<nav><div class="wrap"><b>M. M. Diop · Géographe</b><div class="links"><a href="#projets">Projets</a><a href="#terrain">Terrain</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><b>M. M. Diop · Géographe</b><div class="links"><a href="#projets">Projets</a><a href="#terrain">Terrain</a><a href="#services">Services</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
 .hero{background:var(--deep) url(img/topo.svg) center/cover no-repeat;color:#fff;padding:64px 0 72px}
@@ -191,6 +191,42 @@ section h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:12px}
   </div>
   <div class="galnav"><button id="fPrev" aria-label="Photo précédente">←</button><button id="fNext" aria-label="Photo suivante">→</button></div>
   <div class="gal" id="gal2"></div>
+</div></section>
+
+<style>
+.serv{background:var(--deep);color:#fff}
+.serv .lead{color:#c9dbe0}.serv .kicker{color:var(--acc)}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-bottom:34px}
+.off{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.off img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.off div{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.off h3{font-size:19px;color:#fff}
+.off p{margin:0;color:#d2e2e6;font-size:15px}
+.off ul{margin:0;padding-left:18px;color:#d2e2e6;font-size:14.5px}
+.off .for{font-size:13.5px;color:var(--acc);font-weight:600;margin-top:auto}
+.proc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;list-style:none;padding:0;margin:0 0 30px;counter-reset:p}
+.proc li{background:rgba(255,255,255,.05);border-radius:12px;padding:14px 16px;font-size:14.5px;color:#d7e5e9}
+.proc li::before{counter-increment:p;content:counter(p);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#1d1208;font-weight:700;font-size:13px;margin-bottom:8px}
+.proc b{display:block;color:#fff;font-family:Sora;font-size:15.5px;margin-bottom:2px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.cta p{margin:0;color:#c9dbe0;font-size:14.5px;max-width:52ch}
+</style>
+<section class="serv" id="services"><div class="wrap">
+  <div class="kicker">Services</div>
+  <h2>Cartes animées et visuels 3D sur mesure</h2>
+  <p class="lead">Je réalise des cartes et des animations à partir de données géographiques vérifiables (IGN, OpenStreetMap, vos propres couches SIG), pour des vidéos, des présentations ou des réunions publiques.</p>
+  <div class="offers">
+    <article class="off"><img src="img/video_45.jpg" alt="Exemple : simulation d’un niveau d’eau sur un relief en 3D" loading="lazy" width="1280" height="560"><div><h3>Vue 3D d’un territoire</h3><p>Une commune, une vallée ou un bassin versant en relief, avec ses couches : eau, bâti, routes, risques.</p><ul><li>Rendu vidéo de 30 s à 1 min</li><li>Images haute définition pour vos supports</li></ul><span class="for">Collectivités, bureaux d’études, enseignants</span></div></article>
+    <article class="off"><img src="img/video_18.jpg" alt="Exemple : couches d’une carte écartées en vue éclatée" loading="lazy" width="980" height="560"><div><h3>Carte animée pour vidéo</h3><p>Une carte qui raconte : un itinéraire, une frontière qui bouge, une zone qui s’étend, des couches qui apparaissent.</p><ul><li>Format 16:9 ou vertical</li><li>Sur mesure, calé sur votre script</li></ul><span class="for">Chaînes de vulgarisation, histoire, géopolitique</span></div></article>
+    <article class="off"><img src="img/carte-vulnerabilite.jpg" alt="Exemple : carte de la zone vulnérable aux inondations" loading="lazy" style="background:#fff;object-fit:contain"><div><h3>Cartes thématiques</h3><p>Cartes propres et lisibles réalisées sous QGIS : localisation, relief, hydrographie, risques, occupation du sol.</p><ul><li>Export PNG, PDF ou format SIG</li><li>Mise en page avec légende, échelle et sources</li></ul><span class="for">Rapports, dossiers, présentations</span></div></article>
+  </div>
+  <ol class="proc">
+    <li><b>Votre besoin</b>Le lieu, le message et le format, en quelques lignes ou par visio.</li>
+    <li><b>Les données</b>Je rassemble les sources et vous indique leurs limites.</li>
+    <li><b>Une maquette</b>Une première version à valider avant le rendu final.</li>
+    <li><b>La livraison</b>Vidéo MP4 et images en haute définition, sources citées.</li>
+  </ol>
+  <div class="cta"><a class="btn p" href="mailto:moustaphaadiop2001@gmail.com?subject=Demande%20de%20carte%20anim%C3%A9e">Demander un devis</a><p>Tarif sur devis selon la durée et les données nécessaires. Réponse sous 48 heures.</p></div>
 </div></section>
 
 <style>
