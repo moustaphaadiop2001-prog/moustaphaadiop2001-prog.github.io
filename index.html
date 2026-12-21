@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mouhamadou Moustapha Diop – Géographe, SIG et géomatique</title>
+<meta name="description" content="Portfolio de Mouhamadou Moustapha Diop, géographe : SIG sous QGIS, analyse du risque inondation, visualisation 3D de territoires (Atlas 3D).">
+<meta property="og:title" content="Mouhamadou Moustapha Diop – Géographe, SIG et géomatique">
+<meta property="og:description" content="Études SIG, cartographie du risque inondation et Atlas 3D, un outil web de visualisation des territoires en relief.">
+<meta property="og:image" content="img/video_45.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14232a;--mut:#5b6b72;--bg:#f6f7f4;--card:#fff;--line:#e2e6e2;--deep:#0f3540;--deep2:#0b2830;--acc:#f08a4b;--blue:#2b7fc4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(11,40,48,.92);backdrop-filter:blur(8px);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+nav b{font-family:Sora;font-weight:600;font-size:15.5px;white-space:nowrap}
+nav .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav .links a{flex:none;text-decoration:none;font-size:14.5px;padding:8px 11px;border-radius:8px;color:#d7e6ea;white-space:nowrap}
+nav .links a:hover{background:rgba(255,255,255,.1);color:#fff}
+@media(max-width:640px){nav b{display:none}}
+</style>
+<nav><div class="wrap"><b>M. M. Diop · Géographe</b><div class="links"><a href="#projets">Projets</a><a href="#terrain">Terrain</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--deep) url(img/topo.svg) center/cover no-repeat;color:#fff;padding:64px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:center}
+.hero .id{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.hero .id img{width:74px;height:74px;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.85)}
+.hero .id span{font-size:14px;color:#bcd4da;line-height:1.35}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:700;letter-spacing:-.01em}
+.hero .role{font-size:clamp(18px,2.2vw,22px);color:var(--acc);font-weight:600;margin:12px 0 16px;font-family:Sora}
+.hero p{color:#d5e4e8;max-width:56ch;margin:0 0 26px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:10px;min-height:44px}
+.btn.p{background:var(--acc);color:#1d1208}.btn.p:hover{background:#f59d63}
+.btn.s{border:1.5px solid rgba(255,255,255,.5);color:#fff;margin-left:8px}.btn.s:hover{background:rgba(255,255,255,.08)}
+.shot{border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.15);position:relative}
+.shot figcaption{position:absolute;left:12px;bottom:12px;background:rgba(10,20,26,.78);font-size:13px;padding:5px 10px;border-radius:7px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:34px}.btn.s{margin-left:0;margin-top:8px}}
+</style>
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="id"><img src="img/photo.jpg" alt="Photo de Mouhamadou Moustapha Diop" width="74" height="74"><span>Licence de géographie et aménagement<br>du territoire · Marseille</span></div>
+    <h1>Mouhamadou Moustapha Diop</h1>
+    <div class="role">Géographe · terrain, SIG et géomatique</div>
+    <p>Du profil de sol observé sur le terrain au modèle numérique de terrain, j’analyse comment le relief organise les territoires, et je cherche à rendre ces analyses lisibles par tous, jusqu’à la visualisation en 3D.</p>
+    <a class="btn p" href="https://moustaphaadiop2001-prog.github.io/atlas-3d/">Ouvrir l’Atlas 3D ↗</a><a class="btn s" href="#projets">Voir mes travaux</a>
+  </div>
+  <figure class="shot" style="margin:0"><img src="img/video_45.jpg" alt="Vue 3D de Saint-Chamond avec la zone vulnérable et la simulation d’un niveau d’eau" width="1280" height="560"></figure>
+</div></header>
+
+<style>
+section{padding:76px 0}
+.kicker{color:var(--blue);font-weight:600;font-size:14.5px;margin-bottom:8px}
+section h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:12px}
+.lead{color:var(--mut);max-width:68ch;margin:0 0 34px}
+.feat{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;align-items:center}
+.feat img{border-radius:12px}
+.feat h3{font-size:25px;margin-bottom:10px}
+.feat ul{padding-left:18px;margin:12px 0 16px;color:#2c3d44}.feat li{margin:3px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.tags span{font-size:13px;background:#eaf2f6;color:#1d4f6e;padding:4px 10px;border-radius:999px}
+.links2{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.links2 a{font-weight:600;text-decoration:none;color:var(--deep);border:1.5px solid var(--deep);padding:10px 14px;border-radius:9px;min-height:44px;display:inline-flex;align-items:center}
+.links2 a.on{background:var(--deep);color:#fff}
+.small{font-size:13.5px;color:var(--mut)}
+@media(max-width:860px){.feat{grid-template-columns:1fr;padding:16px}}
+</style>
+<section id="projets"><div class="wrap">
+  <div class="kicker">Projets</div>
+  <h2>D’une étude SIG à un outil de visualisation 3D</h2>
+  <p class="lead">Mon étude du risque d’inondation à Saint-Chamond (Loire), menée sous QGIS en L3, est le point de départ de deux prolongements : un outil web pour explorer n’importe quel territoire en 3D, et une animation de mes cartes. Un travail de terrain sur les sols des Monts du Forez complète cette lecture du relief.</p>
+
+  <article class="feat">
+    <img src="img/video_18.jpg" alt="Vue éclatée des couches de Saint-Chamond dans l’Atlas 3D" width="980" height="560" loading="lazy">
+    <div>
+      <h3>Atlas 3D · Géographie</h3>
+      <p>Un outil web inspiré des atlas d’anatomie en 3D : on cherche une commune de France et on explore ses « systèmes » géographiques couche par couche.</p>
+      <ul>
+        <li>Relief à partir du MNT de l’IGN, orthophoto ou Plan IGN</li>
+        <li>Cours d’eau, occupation du sol, routes et bâti 3D (OpenStreetMap)</li>
+        <li>Vue éclatée, profil topographique, identification au clic</li>
+        <li>Simulation d’un niveau d’eau et part du territoire concernée</li>
+        <li>Import de couches : PNG, GeoJSON (Lambert 93 compris), GeoTIFF</li>
+      </ul>
+      <div class="tags"><span>IGN RGE ALTI</span><span>OpenStreetMap</span><span>Lambert 93</span><span>GeoJSON</span><span>GeoTIFF</span><span>three.js</span></div>
+      <div class="links2"><a class="on" href="https://moustaphaadiop2001-prog.github.io/atlas-3d/">Ouvrir l’outil ↗</a><a href="https://github.com/moustaphaadiop2001-prog/atlas-3d">Code et documentation</a></div>
+      <p class="small">Conception, choix des données et analyse : moi. Code développé avec l’aide de Claude, un assistant d’IA.</p>
+    </div>
+  </article>
+</div></section>
+
+<style>
+.study{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.study .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start;margin-bottom:28px}
+.steps{display:grid;gap:8px;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start}
+.steps li::before{counter-increment:s;content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-size:13.5px;font-weight:600}
+.find{background:#fff4ec;border-left:4px solid var(--acc);padding:14px 16px;border-radius:8px;margin-top:18px}
+.find b{display:block;font-family:Sora;font-size:17px;margin-bottom:4px}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.gal figure{flex:0 0 min(360px,82%);margin:0;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.gal img{width:100%;height:250px;object-fit:contain;background:#fff}
+.gal figcaption{font-size:13.5px;padding:9px 12px;border-top:1px solid var(--line);color:#2c3d44}
+.galnav{display:flex;gap:8px;justify-content:flex-end;margin-bottom:10px}
+.galnav button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:18px;cursor:pointer}
+@media(max-width:860px){.study .top{grid-template-columns:1fr}}
+</style>
+<section class="study" id="etude"><div class="wrap">
+  <div class="top">
+    <div>
+      <div class="kicker">Étude SIG · L3, Université Jean Monnet (2025)</div>
+      <h2>Le Gier à Saint-Chamond : relief, bassin versant et vulnérabilité</h2>
+      <p class="lead" style="margin-bottom:0">Quelle représentation peut-on donner du risque d’inondation dans une commune traversée par le Gier et ses affluents ? J’ai répondu par une série de cartes sous QGIS.</p>
+      <div class="links2" style="margin-top:18px"><a href="https://moustaphaadiop2001-prog.github.io/atlas-3d/Rapport_SIG_Saint-Chamond.pdf">Lire le rapport (PDF)</a></div>
+    </div>
+    <div>
+      <ol class="steps">
+        <li><span>Localisation de la commune, du réseau hydrographique, de la prise d’eau et des barrages</span></li>
+        <li><span>Délimitation du bassin versant à partir d’un MNT (331 à 1056 m)</span></li>
+        <li><span>Hiérarchisation du réseau hydrographique (ordres 1 à 8)</span></li>
+        <li><span>Lecture du relief par les courbes de niveau et un bloc 3D</span></li>
+        <li><span>Délimitation de la zone vulnérable anthropisée et profil topographique</span></li>
+      </ol>
+      <div class="find"><b>Résultat</b>Habitat, routes et zones d’activité se concentrent dans le fond de vallée du Gier, là où la pente est la plus faible et où convergent les cours d’eau : c’est là que la vulnérabilité est la plus forte.</div>
+    </div>
+  </div>
+  <div class="galnav"><button id="gPrev" aria-label="Carte précédente">←</button><button id="gNext" aria-label="Carte suivante">→</button></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<style>
+.vid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:36px;align-items:center}
+.vid video{width:100%;border-radius:14px;background:#000;display:block}
+@media(max-width:860px){.vid{grid-template-columns:1fr}}
+</style>
+<section id="animation"><div class="wrap vid">
+  <video controls preload="none" poster="img/video_3.jpg" playsinline><source src="https://moustaphaadiop2001-prog.github.io/atlas-3d/Saint-Chamond_3D_simulation_eau.mp4" type="video/mp4">Votre navigateur ne lit pas cette vidéo.</video>
+  <div>
+    <div class="kicker">Animation 3D · 1 min 15</div>
+    <h2>Mes cartes en relief</h2>
+    <p class="lead" style="margin-bottom:14px">Les cartes de l’étude, drapées sur le relief puis écartées couche par couche. La séquence se termine par une simulation du niveau d’eau de 331 à 430 m.</p>
+    <p>À 400 m, plus de la moitié de la zone vulnérable se trouve sous le niveau simulé, contre 11 % de la commune : une manière visuelle de montrer pourquoi le fond de vallée est le plus exposé.</p>
+    <p class="small">Simulation illustrative par remplissage du relief, sans valeur de modélisation hydraulique.</p>
+  </div>
+</div></section>
+
+<style>
+.forez{background:#eef2ec;border-top:1px solid var(--line)}
+.fz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:start;margin-bottom:30px}
+.etg{display:grid;gap:6px}
+.band{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;border-radius:12px;padding:12px 14px;color:#fff}
+.band .alt{font-family:Sora;font-weight:600;font-size:15px;line-height:1.25;white-space:nowrap}.band .alt small{white-space:normal}
+.band .alt small{display:block;font-family:Inter;font-weight:400;font-size:12px;opacity:.85}
+.band h3{font-size:16px;margin-bottom:3px;color:#fff}
+.band p{margin:0;font-size:13.5px;line-height:1.45;opacity:.95}
+.band b{font-weight:600}
+.az{margin-top:12px;background:#fff;border:1px dashed #9aa79b;border-radius:12px;padding:12px 14px;font-size:14px}
+.az b{font-family:Sora}
+.fzimg{border-radius:14px;margin-bottom:16px}
+@media(max-width:860px){.fz{grid-template-columns:1fr}.band{grid-template-columns:92px minmax(0,1fr)}}
+</style>
+<section class="forez" id="terrain"><div class="wrap">
+  <div class="fz">
+    <div>
+      <div class="kicker">Terrain · Biogéographie, L3 (2025)</div>
+      <h2>L’étagement des sols, des Monts du Forez à la plaine de la Loire</h2>
+      <p class="lead" style="margin-bottom:16px">Lors de sorties de terrain, j’ai observé et décrit des profils de sol le long du versant oriental des Monts du Forez, du col des Supeyres (1 350 m) jusqu’à la plaine du Forez à Marclopt (345 m), pour comprendre comment l’altitude, le climat, la topographie et l’action humaine les différencient.</p>
+      <img class="fzimg" src="img/forez-marclopt.jpg" alt="Champ labouré à Marclopt, plaine du Forez : exemple d’anthroposol" width="1200" height="810" loading="lazy">
+      <div class="find"><b>Résultat</b>Deux familles de sols se dégagent : des sols <b style="display:inline;font-family:inherit;font-size:inherit">zonaux</b>, rangés par le gradient d’altitude et de climat (Alocrisols, Podzosols, Brunisols), et des sols <b style="display:inline;font-family:inherit;font-size:inherit">azonaux</b>, liés à l’eau, à la topographie ou à l’action humaine (Histosols, Réductisols, Anthroposols).</div>
+      <p style="margin-top:16px">Ce terrain est le complément de mon travail en SIG : il relie une observation ponctuelle, un profil de sol, à un gradient spatial que le relief et les couches d’un SIG permettent ensuite de cartographier.</p>
+      <div class="links2"><a href="docs/Rapport_terrain_Forez.pdf">Lire le compte rendu (PDF)</a></div>
+    </div>
+    <div>
+      <div class="etg" id="etg" role="list" aria-label="Étagement des sols le long du versant"></div>
+      <div class="az"><b>Sols azonaux</b> · Histosols des tourbières des Égaux (1 300 m), gorgés d’eau en permanence ; Réductisols à Arthun (600 m), saturés par une nappe qui fluctue ; Anthroposols, sols transformés par des décennies de labour.</div>
+    </div>
+  </div>
+  <div class="galnav"><button id="fPrev" aria-label="Photo précédente">←</button><button id="fNext" aria-label="Photo suivante">→</button></div>
+  <div class="gal" id="gal2"></div>
+</div></section>
+
+<style>
+.skills{background:var(--deep2);color:#fff}
+.skills .lead{color:#b9ccd2}.skills .kicker{color:var(--acc)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.sk{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:18px}
+.sk h3{font-size:17px;margin-bottom:10px;color:#fff}
+.sk div{display:flex;flex-wrap:wrap;gap:6px}
+.sk span{font-size:13.5px;background:rgba(255,255,255,.1);padding:4px 10px;border-radius:999px;color:#e2eef1}
+</style>
+<section class="skills" id="competences"><div class="wrap">
+  <div class="kicker">Compétences</div>
+  <h2>Ce que je sais faire</h2>
+  <p class="lead">Des outils de la géomatique à la restitution des résultats.</p>
+  <div class="sgrid" id="sk"></div>
+</div></section>
+
+<style>
+.tl{display:grid;gap:0;max-width:820px}
+.ev{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ev time{color:var(--blue);font-weight:600;font-size:14.5px}
+.ev h3{font-size:17.5px;margin-bottom:4px}
+.ev p{margin:0;color:var(--mut);font-size:15px}
+.ev.main h3{font-size:20px}
+@media(max-width:600px){.ev{grid-template-columns:1fr;gap:4px}}
+</style>
+<section id="parcours"><div class="wrap">
+  <div class="kicker">Parcours</div>
+  <h2>Formation et expériences</h2>
+  <p class="lead">Une formation de géographe, complétée par des expériences où la rigueur, la gestion de données et l’engagement comptent.</p>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+.contact{background:var(--deep) url(img/topo.svg) center/cover no-repeat;color:#fff;text-align:center}
+.contact .lead{color:#cfe0e5;margin:0 auto 26px}
+.cl{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cl a{background:#fff;color:var(--deep);text-decoration:none;font-weight:600;padding:12px 18px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center;gap:8px}
+.cl a.acc{background:var(--acc);color:#1d1208}
+footer{background:var(--deep2);color:#93aab1;font-size:13px;padding:22px 0;text-align:center}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Échangeons</h2>
+  <p class="lead">Un projet en SIG, une question sur mes travaux ou une formation en géomatique à me présenter ? Écrivez-moi.</p>
+  <div class="cl"><a class="acc" href="mailto:moustaphaadiop2001@gmail.com">✉ moustaphaadiop2001@gmail.com</a><a href="https://www.linkedin.com/in/moustapha-diop-851a0a228/">LinkedIn ↗</a><a href="https://github.com/moustaphaadiop2001-prog">GitHub ↗</a></div>
+</div></section>
+<footer>© 2026 Mouhamadou Moustapha Diop · Marseille · Cartes réalisées sous QGIS (données IGN, Administratif 42, Quick OSM, NASA)</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MAPS=[
+ ['carte-localisation.jpg','Localisation de la commune et de ses points d’eau : le Gier, le Janon, la prise d’eau et les barrages'],
+ ['carte-bassin-versant.jpg','Bassin versant : la vallée vers 330 m, les reliefs du nord et du sud au-delà de 1000 m'],
+ ['carte-hierarchisation.jpg','Hiérarchisation du réseau hydrographique, de l’ordre 1 à l’ordre 8'],
+ ['carte-courbes.jpg','Courbes de niveau : relief escarpé au nord et au sud, vallée plus douce au centre-est'],
+ ['carte-vulnerabilite.jpg','Zone vulnérable anthropisée installée dans le fond de vallée'],
+ ['bloc-3d-qgis.jpg','Bloc 3D du bassin versant et de la zone vulnérable (QGIS 3D)']];
+const gal=document.getElementById('gal');
+gal.innerHTML=MAPS.map(([f,c])=>`<figure><img src="img/${f}" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('');
+const step=()=>gal.querySelector('figure').getBoundingClientRect().width+14;
+document.getElementById('gPrev').onclick=()=>gal.scrollBy({left:-step(),behavior:'smooth'});
+document.getElementById('gNext').onclick=()=>gal.scrollBy({left:step(),behavior:'smooth'});
+gal.tabIndex=0; gal.addEventListener('keydown',e=>{ if(e.key==='ArrowRight') gal.scrollBy({left:step()}); if(e.key==='ArrowLeft') gal.scrollBy({left:-step()}); });
+
+const ETG=[
+ ['≈ 1 350 m','~1 400 mm/an · 4-5 °C','Étage subalpin','Lande des Hautes-Chaumes, pâturée ou non','<b>Alocrisols humiques</b> : sols très acides, riches en matière organique mal décomposée (col des Supeyres)','#5b6f8c'],
+ ['≈ 1 000 m','800-1 100 mm/an · 5-10 °C','Étage montagnard','Hêtraie-sapinière ; reboisements d’épicéas sur d’anciennes parcelles agricoles','<b>Podzosols meubles</b> : horizon gris lessivé au-dessus d’un horizon ocre d’accumulation de fer et d’aluminium (Saint-Romain)','#3f7a64'],
+ ['345 – 630 m','600-800 mm/an · 8-11 °C','Étage collinéen','Chênaie-charmaie presque disparue au profit des cultures, des villes et des infrastructures','<b>Brunisols</b> devenus Anthroposols par le labour ; Fluviosols et Luvisols vers la Loire','#9a7a3c']];
+document.getElementById('etg').innerHTML=ETG.map(([a,c,t,v,so,col])=>`<div class="band" role="listitem" style="background:${col}"><div class="alt">${esc(a)}<small>${esc(c)}</small></div><div><h3>${esc(t)}</h3><p>${esc(v)}</p><p style="margin-top:4px">${so}</p></div></div>`).join('');
+const FZ=[
+ ['forez-lande.jpg','Lande pâturée des Hautes-Chaumes, étage subalpin, col des Supeyres (1 350 m)'],
+ ['forez-alocrisol.jpg','Profil d’un Alocrisol humique, étage subalpin (1 350 m)'],
+ ['forez-podzosol.jpg','Coupe d’un Podzosol meuble, étage montagnard, Saint-Romain (1 000 m)'],
+ ['forez-humus.jpg','Humus sous forêt, étage montagnard, Valcivières (1 000 m)'],
+ ['forez-brunisol.jpg','Brunisol devenu Anthroposol après des décennies de culture, étage collinéen (600 m)'],
+ ['forez-histosol.jpg','Histosol des tourbières des Égaux, Valcivières (1 300 m)'],
+ ['forez-reductisol.jpg','Réductisol, étage collinéen, Arthun (600 m)']];
+const g2=document.getElementById('gal2');
+g2.innerHTML=FZ.map(([f,c])=>`<figure><img src="img/${f}" alt="${esc(c)}" loading="lazy" style="object-fit:cover"><figcaption>${esc(c)}</figcaption></figure>`).join('');
+const st2=()=>g2.querySelector('figure').getBoundingClientRect().width+14;
+document.getElementById('fPrev').onclick=()=>g2.scrollBy({left:-st2(),behavior:'smooth'});
+document.getElementById('fNext').onclick=()=>g2.scrollBy({left:st2(),behavior:'smooth'});
+const SK=[
+ ['Logiciels SIG et télédétection',['QGIS','ArcGIS','ENVI','QGIS 3D']],
+ ['Analyse spatiale',['Bassin versant','Hiérarchisation hydrographique','MNT et courbes de niveau','Profils topographiques','Cartographie de la vulnérabilité']],
+ ['Données et formats',['IGN (RGE ALTI, orthophotos, Géoportail)','OpenStreetMap','API Découpage administratif','GeoJSON, GeoTIFF','Lambert 93, WGS84']],
+ ['Terrain',['Description de profils de sol','Pédologie et biogéographie','Enquêtes de terrain','Sphinx','Rédaction de comptes rendus']],
+ ['Restitution',['Mise en page cartographique','Visualisation 3D','Vidéo d’animation','PowerPoint, Canva']],
+ ['Outils et langues',['Excel, Word','IA : Claude, ChatGPT, Grok','Français courant','Anglais et espagnol scolaires']]];
+document.getElementById('sk').innerHTML=SK.map(([t,l])=>`<div class="sk"><h3>${esc(t)}</h3><div>${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+const TL=[
+ ['2022 – 2025','Licence de géographie et aménagement du territoire','Université Jean Monnet, Saint-Étienne. Études SIG sous QGIS, dont l’analyse du risque d’inondation à Saint-Chamond, et sorties de terrain en biogéographie dans les Monts du Forez.',1],
+ ['2025 – 2026','Volontaire en service civique · AFEV','Accompagnement d’un enfant dans son parcours, organisation et suivi des activités, lutte contre les inégalités socio-éducatives. Précédé d’un mentorat AFEV (2024-2025).'],
+ ['2022 – 2023','Inventoriste · RGIS','Comptage et saisie de données avec des outils mobiles, transmission vers la base de données de l’entreprise, travail en autonomie.'],
+ ['2023 – 2026','Restauration · Quick, Wok Cay','Accueil, commandes, caisse et stocks : rigueur, respect des procédures et travail en équipe. CAP restauration (2025-2026).'],
+ ['2025','PSC 1','Certificat de compétences de citoyen de sécurité civile.']];
+document.getElementById('tl').innerHTML=TL.map(([d,t,p,m])=>`<div class="ev ${m?'main':''}"><time>${esc(d)}</time><div><h3>${esc(t)}</h3><p>${esc(p)}</p></div></div>`).join('');
+}
+</script>
+</body>
+</html>
