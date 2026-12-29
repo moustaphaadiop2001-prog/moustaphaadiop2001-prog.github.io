@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mouhamadou Moustapha Diop – Géographe, SIG et géomatique</title>
-<meta name="description" content="Portfolio de Mouhamadou Moustapha Diop, géographe : SIG sous QGIS, analyse du risque inondation, visualisation 3D de territoires (Atlas 3D).">
+<meta name="description" content="Portfolio de Mouhamadou Moustapha Diop, géographe : SIG sous QGIS, analyse du risque inondation, cadastre et foncier, visualisation 3D de territoires (Atlas 3D).">
 <meta property="og:title" content="Mouhamadou Moustapha Diop – Géographe, SIG et géomatique">
 <meta property="og:description" content="Études SIG, cartographie du risque inondation et Atlas 3D, un outil web de visualisation des territoires en relief.">
 <meta property="og:image" content="img/video_45.jpg">
@@ -33,7 +33,7 @@ nav .links a{flex:none;text-decoration:none;font-size:14.5px;padding:8px 11px;bo
 nav .links a:hover{background:rgba(255,255,255,.1);color:#fff}
 @media(max-width:640px){nav b{display:none}}
 </style>
-<nav><div class="wrap"><b>M. M. Diop · Géographe</b><div class="links"><a href="#projets">Projets</a><a href="#terrain">Terrain</a><a href="#services">Services</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><b>M. M. Diop · Géographe</b><div class="links"><a href="#projets">Projets</a><a href="#cadastre">Cadastre</a><a href="#terrain">Terrain</a><a href="#videos">Vidéos</a><a href="#services">Services</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
 .hero{background:var(--deep) url(img/topo.svg) center/cover no-repeat;color:#fff;padding:64px 0 72px}
@@ -101,6 +101,42 @@ section h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:12px}
       <p class="small">Conception, choix des données et analyse : moi. Code développé avec l’aide de Claude, un assistant d’IA.</p>
     </div>
   </article>
+</div></section>
+
+<style>
+.mp{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:32px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:22px}
+.mp>a img{border:1px solid var(--line);border-radius:10px;background:#fff}
+.mp h3{font-size:23px;margin-bottom:10px;line-height:1.2}
+.mp p{margin:0 0 12px}
+.mp .find{margin:0 0 14px}
+.zoom{display:block;font-size:13.5px;color:var(--mut);margin-top:8px}
+@media(max-width:860px){.mp{grid-template-columns:1fr;padding:16px}}
+</style>
+<section id="cadastre" style="padding-top:0"><div class="wrap">
+  <div class="kicker">Cadastre et foncier · Marseille, décembre 2026</div>
+  <h2>Lire une ville dans ses parcelles</h2>
+  <p class="lead">Aider une ville à repérer et à suivre ses copropriétés en difficulté, et rendre les données d’un territoire lisibles pour décider : c’est ce qui m’intéresse dans la géomatique. Ces deux cartes partent du cadastre ouvert de la DGFiP.</p>
+
+  <article class="mp">
+    <a href="img/carte-kalliste.jpg" target="_blank" rel="noopener"><img src="img/carte-kalliste.jpg" alt="Carte cadastrale du Parc Kalliste à Marseille : statut des douze parcelles, immeubles démolis, en démolition, en carence ou en plan de sauvegarde" width="2200" height="1556" loading="lazy"><span class="zoom">Ouvrir la carte en grand</span></a>
+    <div>
+      <h3>Parc Kalliste (15e) : où en est chaque copropriété ?</h3>
+      <p>J’ai croisé les parcelles et les bâtiments du cadastre avec les délibérations de la Métropole et la presse locale, pour donner à chaque parcelle un statut : démolie, en démolition, en carence ou en plan de sauvegarde.</p>
+      <div class="find"><b>Résultat</b>Une seule carte montre l’état des neuf immeubles, sur 12 parcelles et 8,7 ha.</div>
+      <div class="tags"><span>QGIS</span><span>Cadastre Etalab 2026</span><span>Copropriétés dégradées</span><span>Lambert 93</span></div>
+    </div>
+  </article>
+
+  <article class="mp">
+    <a href="img/carte-panier-euromed.jpg" target="_blank" rel="noopener"><img src="img/carte-panier-euromed.jpg" alt="Deux cartes à la même échelle : largeur des parcelles au Panier et dans le secteur Joliette-Arenc d’Euroméditerranée" width="2200" height="1556" loading="lazy"><span class="zoom">Ouvrir la carte en grand</span></a>
+    <div>
+      <h3>Du Panier à Euroméditerranée : deux façons de découper la ville</h3>
+      <p>J’ai mesuré la largeur de chaque parcelle, puis comparé les deux quartiers à la même échelle : 1 074 parcelles au Panier, 238 entre la Joliette et Arenc.</p>
+      <div class="find"><b>Résultat</b>La largeur médiane passe de 6 m au Panier à 15 m à Joliette – Arenc, et la surface médiane de 65 à 450 m².</div>
+      <div class="tags"><span>QGIS</span><span>Cadastre Etalab 2026</span><span>Analyse parcellaire</span><span>Morphologie urbaine</span></div>
+    </div>
+  </article>
+  <p class="small">Sujets, choix des données et validation : moi. Préparation des données et mise en page réalisées avec l’aide de Claude, un assistant d’IA.</p>
 </div></section>
 
 <style>
@@ -189,8 +225,28 @@ section h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:12px}
       <div class="az"><b>Sols azonaux</b> · Histosols des tourbières des Égaux (1 300 m), gorgés d’eau en permanence ; Réductisols à Arthun (600 m), saturés par une nappe qui fluctue ; Anthroposols, sols transformés par des décennies de labour.</div>
     </div>
   </div>
+  <figure style="margin:0 0 30px"><a href="img/carte-relief-forez.jpg" target="_blank" rel="noopener"><img src="img/carte-relief-forez.jpg" alt="Carte du relief des Monts du Forez avec les six arrêts de terrain et le type de sol observé" width="2000" height="1414" loading="lazy" style="border:1px solid var(--line);border-radius:14px;background:#fff"></a><figcaption class="small" style="margin-top:8px">Le relief et les six arrêts, carte réalisée sous QGIS (IGN, BD ALTI 25 m). Les altitudes sont lues sur le modèle de terrain et peuvent différer de celles notées dans le compte rendu. Positions d’Arthun et de Lézigneux approximatives.</figcaption></figure>
   <div class="galnav"><button id="fPrev" aria-label="Photo précédente">←</button><button id="fNext" aria-label="Photo suivante">→</button></div>
   <div class="gal" id="gal2"></div>
+</div></section>
+
+<style>
+.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.vc{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.vc:hover{border-color:var(--blue)}
+.vc img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.vc div{padding:16px 18px 18px}.vc h3{font-size:19px;margin-bottom:8px;line-height:1.25}.vc p{margin:0 0 10px;color:var(--mut);font-size:15px}
+.vc span{font-weight:600;color:var(--blue);font-size:14.5px}
+</style>
+<section id="videos"><div class="wrap">
+  <div class="kicker">Vulgarisation · chaîne YouTube Terres en 3D</div>
+  <h2>Expliquer un territoire en quelques minutes</h2>
+  <p class="lead">Je transforme mes travaux de licence en vidéos courtes : un territoire, une question, des cartes en relief et des sources citées.</p>
+  <div class="vg">
+    <a class="vc" href="https://youtu.be/soCobLtcGLQ" target="_blank" rel="noopener"><img src="img/video2-forez.jpg" alt="Miniature de la vidéo sur les sols des Monts du Forez" width="900" height="506" loading="lazy"><div><h3>Les sols des Monts du Forez en 3D</h3><p>Du col des Supeyres à la plaine de la Loire, arrêt par arrêt, à partir de mes sorties de terrain.</p><span>Voir la vidéo ↗</span></div></a>
+    <a class="vc" href="https://youtu.be/v_0Dlj0SjH8" target="_blank" rel="noopener"><img src="img/video_45.jpg" alt="Vue 3D de Saint-Chamond avec un niveau d’eau simulé" width="1280" height="560" loading="lazy"><div><h3>Saint-Chamond, piège à eau ?</h3><p>Pourquoi le fond de vallée du Gier concentre la vulnérabilité, à partir de mon étude SIG de L3.</p><span>Voir la vidéo ↗</span></div></a>
+  </div>
+  <p class="small" style="margin-top:16px">Rendu 3D et montage réalisés avec l’aide de Claude, un assistant d’IA.</p>
 </div></section>
 
 <style>
@@ -274,7 +330,7 @@ footer{background:var(--deep2);color:#93aab1;font-size:13px;padding:22px 0;text-
   <p class="lead">Un projet en SIG, une question sur mes travaux ou une formation en géomatique à me présenter ? Écrivez-moi.</p>
   <div class="cl"><a class="acc" href="mailto:moustaphaadiop2001@gmail.com">✉ moustaphaadiop2001@gmail.com</a><a href="https://www.linkedin.com/in/moustapha-diop-851a0a228/">LinkedIn ↗</a><a href="https://github.com/moustaphaadiop2001-prog">GitHub ↗</a></div>
 </div></section>
-<footer>© 2026 Mouhamadou Moustapha Diop · Marseille · Cartes réalisées sous QGIS (données IGN, Administratif 42, Quick OSM, NASA)</footer>
+<footer>© 2026 Mouhamadou Moustapha Diop · Marseille · Cartes réalisées sous QGIS (données IGN, Administratif 42, Quick OSM, NASA, cadastre DGFiP)</footer>
 
 <script>
 {
@@ -313,7 +369,7 @@ document.getElementById('fPrev').onclick=()=>g2.scrollBy({left:-st2(),behavior:'
 document.getElementById('fNext').onclick=()=>g2.scrollBy({left:st2(),behavior:'smooth'});
 const SK=[
  ['Logiciels SIG et télédétection',['QGIS','ArcGIS','ENVI','QGIS 3D']],
- ['DAO et cadastre',['QCAD : calques, cotation, export DXF (bases)','Échanges DXF ↔ QGIS','Cadastre DXF-PCI de la DGFiP','Définition du SCR d’une couche (Lambert 93 / Web Mercator)']],
+ ['DAO et cadastre',['QCAD : calques, cotation, export DXF (bases)','Échanges DXF ↔ QGIS','Cadastre DXF-PCI de la DGFiP','Cadastre Etalab : analyse parcellaire','Définition du SCR d’une couche (Lambert 93 / Web Mercator)']],
  ['Analyse spatiale',['Bassin versant','Hiérarchisation hydrographique','MNT et courbes de niveau','Profils topographiques','Cartographie de la vulnérabilité']],
  ['Données et formats',['IGN (RGE ALTI, orthophotos, Géoportail)','OpenStreetMap','API Découpage administratif','GeoJSON, GeoTIFF, DXF','Lambert 93, WGS84']],
  ['Terrain',['Description de profils de sol','Pédologie et biogéographie','Enquêtes de terrain','Sphinx','Rédaction de comptes rendus']],
@@ -322,10 +378,11 @@ const SK=[
 document.getElementById('sk').innerHTML=SK.map(([t,l])=>`<div class="sk"><h3>${esc(t)}</h3><div>${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
 
 const TL=[
+ ['Depuis déc. 2026','Terres en 3D · projet personnel','Cartes sous QGIS et vidéos de vulgarisation sur les territoires : risque d’inondation, sols, cadastre de Marseille.',1],
  ['2022 – 2025','Licence de géographie et aménagement du territoire','Université Jean Monnet, Saint-Étienne. Études SIG sous QGIS, dont l’analyse du risque d’inondation à Saint-Chamond, et sorties de terrain en biogéographie dans les Monts du Forez.',1],
  ['2025 – 2026','Volontaire en service civique · AFEV','Accompagnement d’un enfant dans son parcours, organisation et suivi des activités, lutte contre les inégalités socio-éducatives. Précédé d’un mentorat AFEV (2024-2025).'],
  ['2022 – 2023','Inventoriste · RGIS','Comptage et saisie de données avec des outils mobiles, transmission vers la base de données de l’entreprise, travail en autonomie.'],
- ['2023 – 2026','Restauration · Quick, Wok Cay','Accueil, commandes, caisse et stocks : rigueur, respect des procédures et travail en équipe. CAP restauration (2025-2026).'],
+ ['2023 – 2026','Restauration · Quick, Wok Cay','Accueil, commandes, caisse et stocks : rigueur, respect des procédures et travail en équipe. Formation en alternance en restauration (2025-2026).'],
  ['2025','PSC 1','Certificat de compétences de citoyen de sécurité civile.']];
 document.getElementById('tl').innerHTML=TL.map(([d,t,p,m])=>`<div class="ev ${m?'main':''}"><time>${esc(d)}</time><div><h3>${esc(t)}</h3><p>${esc(p)}</p></div></div>`).join('');
 }
