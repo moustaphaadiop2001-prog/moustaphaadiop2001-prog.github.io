@@ -226,7 +226,7 @@ section h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:12px}
     </div>
     <div>
       <div class="etg" id="etg" role="list" aria-label="Étagement des sols le long du versant"></div>
-      <div class="az"><b>Sols azonaux</b> · Histosols des tourbières des Égaux (1 400 m), gorgés d’eau en permanence ; Réductisols à Arthun (370 m), saturés par une nappe qui fluctue ; Anthroposols, sols transformés par des décennies de labour.</div>
+      <div class="az"><b>Sols azonaux</b> · Histosols des tourbières des Égaux (1 400 m), gorgés d’eau en permanence ; Réductisols à Arthun (300 à 600 m), saturés par une nappe qui fluctue ; Anthroposols, sols transformés par des décennies de labour.</div>
       <img class="fzimg" style="margin:16px 0 0" src="img/forez-marclopt.jpg" alt="Champ labouré à Marclopt, plaine du Forez : exemple d’anthroposol" width="1200" height="810" loading="lazy">
     </div>
   </div>
@@ -366,7 +366,7 @@ const FZ=[
  ['forez-humus.jpg','Humus sous forêt, étage montagnard, Valcivières (1 000 m)'],
  ['forez-brunisol.jpg','Brunisol devenu Anthroposol après des décennies de culture, étage collinéen, Lézigneux (636 m)'],
  ['forez-histosol.jpg','Histosol des tourbières des Égaux, Valcivières (1 400 m)'],
- ['forez-reductisol.jpg','Réductisol, étage collinéen, Arthun (370 m)']];
+ ['forez-reductisol.jpg','Réductisol, étage collinéen, Arthun (300 à 600 m)']];
 const g2=document.getElementById('gal2');
 g2.innerHTML=FZ.map(([f,c])=>`<figure><img src="img/${f}" alt="${esc(c)}" loading="lazy" style="object-fit:cover"><figcaption>${esc(c)}</figcaption></figure>`).join('');
 const st2=()=>g2.querySelector('figure').getBoundingClientRect().width+14;
